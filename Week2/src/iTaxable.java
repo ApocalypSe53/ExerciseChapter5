@@ -1,0 +1,4 @@
+interface iTaxable {
+    double calculateTax();
+}
+
